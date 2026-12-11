@@ -1,0 +1,95 @@
+{
+  "bundled": [
+    "alphabet",
+    "numbers"
+  ],
+  "cdn": "https://cdn.jsdelivr.net/gh/shahos10/shahos-assets@v1/",
+  "generated": "2026-12-11T10:59:59Z",
+  "version": 1,
+  "worlds": {
+    "animals": {
+      "bytes": 20488263,
+      "files": 120,
+      "models": 40,
+      "sha256": "c05e43478ed552a22c413bd7b260df593bbe06e0195ac09cc815ee6c43117d90",
+      "zip": "worlds/animals.zip"
+    },
+    "birds": {
+      "bytes": 202774,
+      "files": 24,
+      "models": 8,
+      "sha256": "c59b1b4f37d6aef154e48e79deaa3fe81cc61537ae936614d5edba94ec67d8e7",
+      "zip": "worlds/birds.zip"
+    },
+    "currency": {
+      "bytes": 3851529,
+      "files": 83,
+      "models": 23,
+      "sha256": "0c4ce9e79aba33150e243d7145e707d9a4135f54df700507c0922aa239a4bb7e",
+      "zip": "worlds/currency.zip"
+    },
+    "dinosaurs": {
+      "bytes": 879371,
+      "files": 18,
+      "models": 6,
+      "sha256": "24d7c52a1bd2bb02a9a79d4a60629460b30d8865f1421f304054bfca9e980d6c",
+      "zip": "worlds/dinosaurs.zip"
+    },
+    "farm_animals": {
+      "bytes": 2546382,
+      "files": 30,
+      "models": 10,
+      "sha256": "efc4b6576fddd880e785f98c48173c61d7bed4d33cd83efa2be07a4e51365ad9",
+      "zip": "worlds/farm_animals.zip"
+    },
+    "flags": {
+      "bytes": 219425,
+      "files": 30,
+      "models": 10,
+      "sha256": "740ca006a258dced0fff9895fb7c77666e631992e1e742f369119d19a051fff5",
+      "zip": "worlds/flags.zip"
+    },
+    "flowers": {
+      "bytes": 245102,
+      "files": 30,
+      "models": 10,
+      "sha256": "41d56620593c8fa00f6e7cb1b8b5ffe96e346896ff4c38057dcacaa951ffdeb0",
+      "zip": "worlds/flowers.zip"
+    },
+    "fruits": {
+      "bytes": 150491,
+      "files": 21,
+      "models": 7,
+      "sha256": "afe07f369a0351647e3ede8aecdf64bff86e067dd338b381c9d0ffb77d4b11c1",
+      "zip": "worlds/fruits.zip"
+    },
+    "sea_animals": {
+      "bytes": 1120546,
+      "files": 48,
+      "models": 16,
+      "sha256": "2236d556db359b14c6d74a57a8424caf00546ed07632e5e05be75c55f8101061",
+      "zip": "worlds/sea_animals.zip"
+    },
+    "shapes": {
+      "bytes": 560155,
+      "files": 54,
+      "models": 18,
+      "sha256": "627864ee4c9b1f3b308ef7ee6b813b016443feae44b05b6bbeb9e3a3db78f3b9",
+      "zip": "worlds/shapes.zip"
+    },
+    "vegetables": {
+      "bytes": 89565,
+      "files": 15,
+      "models": 5,
+      "sha256": "78f13fba884ff561d66694d43d9358a53f79e238d26b71a199669a2dc1948691",
+      "zip": "worlds/vegetables.zip"
+    },
+    "wild_animals": {
+      "bytes": 2084408,
+      "files": 34,
+      "models": 12,
+      "sha256": "7d4c2b5972e66924147e3974347024561d125da0d2fa034429ad9dfd58981287",
+      "zip": "worlds/wild_animals.zip"
+    }
+  }
+}
